@@ -19,14 +19,22 @@ Indexation process also downloads all used NuGet packages - it's important to bo
 
 Once done, everything is written back in the `anthology` (stored inside `.full-build` folder) and NuGet packages are available (stored inside `.fullbuild\packages` folder and packages.dependencies). You can review them before proceeding.
 
+To get all of this done, just run :+1: 
+
+`fullbuild index`
+
 # Conversion
-Conversion is just using the anthology and apply changes to source code.
-The process consist of:
+Conversion is just using the anthology and apply changes to source code:
+`fullbuild convert`
+
+The process consists of:
 * Changing `ProjectReference` to full-build project references (using some carefully crafted targets)
 * Changing NuGet `Reference`to full-build package references (again using some kick-ass crafted targets)
 * Getting rid of Paket stuff (same as NuGet)
 * Getting rid of NuGet stuff
 * Getting rid of solution files - they are useless now
+
+Please note that full-build does not remove spurious targets inclusion. You will have to do the cleanup all by yourself.
 
 # Done
 Being done on this is just a matter of building. You are strongly urged to perform a [local build](View) before committing anything.
