@@ -19,7 +19,7 @@ Indexation process also downloads all used NuGet packages - it's important to bo
 
 Once done, everything is written back in the `anthology` (stored inside `.full-build` folder) and NuGet packages are available (stored inside `.fullbuild\packages` folder and packages.dependencies). You can review them before proceeding.
 
-To get all of this done, just run :+1: 
+To get all of this done, just run: 
 
 `fullbuild index`
 
