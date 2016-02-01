@@ -1,4 +1,4 @@
-Conversion is the art of making things work with full-build. FTW.
+Conversion is the art of making things work with full-build, FTW.
 
 Once you have configured [NuGet](NuGet) and [repositories](Repository) (hey, you did it right ?), you can move on to conversion.
 
