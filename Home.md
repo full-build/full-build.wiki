@@ -11,4 +11,4 @@ Still there is a workflow to learn to be more effective and friendlier with team
 4. [Anthology](https://github.com/pchalamet/full-build/wiki/Anthology) : a universe of dependencies
 4. [View](https://github.com/pchalamet/full-build/wiki/View-management) : because source code is to be compiled
 5. [Application](https://github.com/pchalamet/full-build/wiki/Application-management) : compiled code have to be packaged
-6. [Version](https://github.com/pchalamet/full-build/wiki/Version-management) : it's better to debug application with corresponding source code
+6. [Version](https://github.com/pchalamet/full-build/wiki/Version-management) : it's better to debug application with corresponding source code, really
