@@ -15,7 +15,7 @@ After setup, anthology is pretty much empty. To add a NuGet source, use followin
 # List NuGet sources
 Viewing NuGet sources is simple as running this command:
 
-`list nutet`
+`list nuget`
 
 # Drop NuGet source
 Well, this is not supported. Come back later !
