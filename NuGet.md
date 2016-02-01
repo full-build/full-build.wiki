@@ -1,4 +1,5 @@
 OK, you did manage to survive workspace creation. Good !
+
 Time is gone where everything was develop in-house. Now, we take components on shelves, and plug them together.
 NuGet can be a great tool if you do not abuse it. In this chapter, we will declare NuGet sources from which projects will be able to take dependency on.
 
