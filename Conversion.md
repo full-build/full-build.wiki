@@ -2,7 +2,7 @@ Conversion is the art of making things work with full-build, FTW.
 
 Once you have configured [NuGet](NuGet) and [repositories](Repository) (hey, you did it right ?), you can move on to conversion.
 
-Conversion works only on cloned repositories. You can quickly clone all your [repositories](Repository) using:
+Conversion works only with cloned repositories. You can quickly clone all your [repositories](Repository) using:
 `fullbuild clone *`
 
 A word of caution first : conversion is not an easy process. It has been designed to work not that bad(TM) but things can go wild sometimes. You might learn patience in this chapter (and how to do a rollback maybe).
