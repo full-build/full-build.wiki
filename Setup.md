@@ -29,4 +29,4 @@ Rules of thumb :
 
 # Done
 So go ahead, commit and .full-build folder.
-See you in [repository management](Repository).
+See you in [NuGet management](NuGet).
