@@ -13,7 +13,7 @@ Of course you can add more than one repository.
 
 # Drop repository
 Sometimes, it's a pleasure to eradicate source code. Running this command will help you feel the joy:
-    fullbuild drop repo <repo-name>
+`fullbuild drop repo <repo-name>`
 
 Please note that depending on projects (more on this later), you might not be able to drop a repository if a project has a dependency on it. Nothing comes for free.
 
