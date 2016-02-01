@@ -39,4 +39,4 @@ Please note that full-build does not remove spurious targets inclusion. You will
 # Done
 Being done on this is just a matter of building. You are strongly urged to perform a [local build](View) before committing anything.
 
-Rules of thumb still apply, this time with converted repository.
+Rules of thumb still apply, this time with converted repositories.
