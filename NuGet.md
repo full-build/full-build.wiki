@@ -19,4 +19,7 @@ Viewing NuGet sources is simple as running this command:
 Well, this is not supported. Come back later !
 
 # Done
-Anthology is starting to take shape. We now have a source for NuGet packages. Let's start adding [repositories](Repository).
+Anthology is starting to take shape. We now have a source for NuGet packages. 
+I'm sure you have forgotten about rules of thumb : commit and push .full-build folder.
+
+Now, let's start adding [repositories](Repository).
