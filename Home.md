@@ -14,3 +14,4 @@ Still there is a workflow to learn to be more effective and friendlier with team
 1. [View](View-management) : let's check source code can be compiled
 1. [Application](Application) : let's ship it !
 1. [Version](Version) : it's better to debug application with corresponding source code, really
+2. [Update](Update) : synchronize with others
