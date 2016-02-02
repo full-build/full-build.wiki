@@ -5,10 +5,10 @@ Before adding a repository, it's wise to remind you can't mix different VCS type
 
 Adding a repository is a matter to name it and specify its URI. Run following command to get this done:
 
-`fullbuild add repo [--branch <branchId>] <repo-name> <msbuild|fake|sticky> <repo-uri>`
+`fullbuild add repo [--branch <branchId>] [--sticky] <repo-name> <msbuild|fake> <repo-uri>`
 * `--branch` is optional. If you want to use a specific branch of your repository, go ahead. Otherwise, default branch will be selected
 * `msbuild|fake|sticky` : choose how you want to build your repository (`msbuild` or `fake` are obvious). 
-`sticky` means you always want this repository in workspace enabling a large panel of shameless hacks.
+* `sticky` means you always want this repository in every workspaces enabling a large panel of shameless hacks.
 
 Of course you can add more than one repository. Amazing.
 
