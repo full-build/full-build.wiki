@@ -21,12 +21,12 @@ Once done, everything is written back in the `anthology` (stored inside `.full-b
 
 To get all of this done, just run: 
 
-`fullbuild index`
+`fullbuild index <repository-wildcard>`
 
 # Conversion
 Conversion is just using the anthology and apply changes to source code:
 
-`fullbuild convert`
+`fullbuild convert <repository-wildcard>`
 
 The process consists of:
 * Changing `ProjectReference` to full-build project references (using some carefully crafted targets)
